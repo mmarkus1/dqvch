@@ -1,23 +1,23 @@
-@prefix : <https://w3id.org/dqvch#> .
+@prefix : <https://mmarkus1.github.io/dqvch#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://w3id.org/dqvch#> .
+@base <https://mmarkus1.github.io/dqvch#> .
 
-<https://w3id.org/dqvch#> rdf:type owl:Ontology ;
-                           <http://purl.org/dc/terms/bibliographicCitation> "Matoni, M., Kesper, A., & Taentzer, G. (2026). Quality of Descriptive Information on Cultural Heritage Objects: Definition and Empirical Evaluation. arXiv:2602.21249. https://doi.org/10.48550/arXiv.2602.21249"@en ;
-                           <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-3975-5238> ,
-                                                              <https://orcid.org/0000-0002-5042-1087> ,
-                                                              <https://orcid.org/0000-0003-4389-5871> ;
-                           <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
-                           <http://purl.org/vocab/vann/preferredNamespacePrefix> "dqvch" ;
-                           <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/dqvch#" ;
-                           rdfs:comment "A vocabulary of data quality dimensions for descriptive information about cultural heritage objects, modelled using W3C DQV."@en ;
-                           rdfs:label "Data Quality Vocabulary for Cultural Heritage (dqvch)"@en ;
-                           rdfs:seeAlso <https://mmarkus1.github.io/dqvch/> ;
-                           owl:versionInfo "1.0.0" .
+<https://mmarkus1.github.io/dqvch#> rdf:type owl:Ontology ;
+                                     <http://purl.org/dc/terms/bibliographicCitation> "Matoni, M., Kesper, A., & Taentzer, G. (2026). Quality of Descriptive Information on Cultural Heritage Objects: Definition and Empirical Evaluation. arXiv:2602.21249. https://doi.org/10.48550/arXiv.2602.21249"@en ;
+                                     <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-3975-5238> ,
+                                                                        <https://orcid.org/0000-0002-5042-1087> ,
+                                                                        <https://orcid.org/0000-0003-4389-5871> ;
+                                     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+                                     <http://purl.org/vocab/vann/preferredNamespacePrefix> "dqvch" ;
+                                     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://mmarkus1.github.io/dqvch#" ;
+                                     rdfs:comment "A vocabulary of data quality dimensions for descriptive information about cultural heritage objects, modelled using W3C DQV."@en ;
+                                     rdfs:label "Data Quality Vocabulary for Cultural Heritage (dqvch)"@en ;
+                                     rdfs:seeAlso <https://mmarkus1.github.io/dqvch/> ;
+                                     owl:versionInfo "1.0.0" .
 
 #################################################################
 #    Annotation properties
@@ -95,7 +95,7 @@
 #    Individuals
 #################################################################
 
-###  https://w3id.org/dqvch#accessibility
+###  https://mmarkus1.github.io/dqvch#accessibility
 :accessibility rdf:type owl:NamedIndividual ,
                         <http://www.w3.org/ns/dqv#Dimension> ;
                <http://www.w3.org/2004/02/skos/core#definition> "Accessibility refers to additional information that govern access to data."@en ;
@@ -106,7 +106,7 @@
                <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#accuracy
+###  https://mmarkus1.github.io/dqvch#accuracy
 :accuracy rdf:type owl:NamedIndividual ,
                    <http://www.w3.org/ns/dqv#Dimension> ;
           <http://www.w3.org/2004/02/skos/core#definition> "Accuracy captures the degree to which a dataset correctly and precisely represents information, in accordance with defined standards."@en ;
@@ -119,7 +119,7 @@
           <http://www.w3.org/ns/dqv#inCategory> :intrinsicDimensions .
 
 
-###  https://w3id.org/dqvch#appropriateness
+###  https://mmarkus1.github.io/dqvch#appropriateness
 :appropriateness rdf:type owl:NamedIndividual ,
                           <http://www.w3.org/ns/dqv#Dimension> ;
                  <http://www.w3.org/2004/02/skos/core#broader> :understandability ;
@@ -132,7 +132,7 @@
                                                               <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#availability
+###  https://mmarkus1.github.io/dqvch#availability
 :availability rdf:type owl:NamedIndividual ,
                        <http://www.w3.org/ns/dqv#Dimension> ;
               <http://www.w3.org/2004/02/skos/core#broader> :accessibility ;
@@ -146,7 +146,7 @@
                                                          <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#causalTraceability
+###  https://mmarkus1.github.io/dqvch#causalTraceability
 :causalTraceability rdf:type owl:NamedIndividual ,
                              <http://www.w3.org/ns/dqv#Dimension> ;
                     <http://www.w3.org/2004/02/skos/core#broader> :traceability ;
@@ -157,7 +157,7 @@
                     <http://www.w3.org/ns/prov#wasDerivedFrom> <https://doi.org/10.1145/3362121> .
 
 
-###  https://w3id.org/dqvch#coherence
+###  https://mmarkus1.github.io/dqvch#coherence
 :coherence rdf:type owl:NamedIndividual ,
                     <http://www.w3.org/ns/dqv#Dimension> ;
            <http://www.w3.org/2004/02/skos/core#broader> :consistency ;
@@ -177,7 +177,7 @@
                                                       <https://doi.org/10.1145/240455.240479> .
 
 
-###  https://w3id.org/dqvch#compactness
+###  https://mmarkus1.github.io/dqvch#compactness
 :compactness rdf:type owl:NamedIndividual ,
                       <http://www.w3.org/ns/dqv#Dimension> ;
              <http://www.w3.org/2004/02/skos/core#broader> :conciseness ;
@@ -192,7 +192,7 @@
              <http://www.w3.org/ns/prov#wasInfluencedBy> <https://doi.org/10.3233/SW-150175> .
 
 
-###  https://w3id.org/dqvch#completeness
+###  https://mmarkus1.github.io/dqvch#completeness
 :completeness rdf:type owl:NamedIndividual ,
                        <http://www.w3.org/ns/dqv#Dimension> ;
               <http://www.w3.org/2004/02/skos/core#definition> "Completeness refers to the extent to which all information required for a particular context of use is present."@en ;
@@ -202,7 +202,7 @@
               <http://www.w3.org/ns/dqv#inCategory> :intrinsicDimensions .
 
 
-###  https://w3id.org/dqvch#compliance
+###  https://mmarkus1.github.io/dqvch#compliance
 :compliance rdf:type owl:NamedIndividual ,
                      <http://www.w3.org/ns/dqv#Dimension> ;
             <http://www.w3.org/2004/02/skos/core#broader> :accuracy ;
@@ -217,7 +217,7 @@
                                                        <https://doi.org/10.3233/SW-150175> .
 
 
-###  https://w3id.org/dqvch#conciseness
+###  https://mmarkus1.github.io/dqvch#conciseness
 :conciseness rdf:type owl:NamedIndividual ,
                       <http://www.w3.org/ns/dqv#Dimension> ;
              <http://www.w3.org/2004/02/skos/core#definition> "Conciseness reflects the degree to which a dataset presents essential information efficiently."@en ;
@@ -227,7 +227,7 @@
              <http://www.w3.org/ns/dqv#inCategory> :intrinsicDimensions .
 
 
-###  https://w3id.org/dqvch#confidentiality
+###  https://mmarkus1.github.io/dqvch#confidentiality
 :confidentiality rdf:type owl:NamedIndividual ,
                           <http://www.w3.org/ns/dqv#Dimension> ;
                  <http://www.w3.org/2004/02/skos/core#broader> :accessibility ;
@@ -241,7 +241,7 @@
                  <http://www.w3.org/ns/prov#wasDerivedFrom> <https://doi.org/10.3233/SW-150175> .
 
 
-###  https://w3id.org/dqvch#consistency
+###  https://mmarkus1.github.io/dqvch#consistency
 :consistency rdf:type owl:NamedIndividual ,
                       <http://www.w3.org/ns/dqv#Dimension> ;
              <http://www.w3.org/2004/02/skos/core#definition> "Consistency refers to the uniformity of information within a dataset without internal conflicts."@en ;
@@ -251,13 +251,13 @@
              <http://www.w3.org/ns/dqv#inCategory> :intrinsicDimensions .
 
 
-###  https://w3id.org/dqvch#contextualDimensions
+###  https://mmarkus1.github.io/dqvch#contextualDimensions
 :contextualDimensions rdf:type owl:NamedIndividual ,
                                <http://www.w3.org/ns/dqv#Category> ;
                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Contextual Dimensions"@en .
 
 
-###  https://w3id.org/dqvch#currency
+###  https://mmarkus1.github.io/dqvch#currency
 :currency rdf:type owl:NamedIndividual ,
                    <http://www.w3.org/ns/dqv#Dimension> ;
           <http://www.w3.org/2004/02/skos/core#definition> "Currency refers to the extent to which a dataset reflects up-to-date information from the domain of interest."@en ;
@@ -268,7 +268,7 @@
           <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#dataCurrency
+###  https://mmarkus1.github.io/dqvch#dataCurrency
 :dataCurrency rdf:type owl:NamedIndividual ,
                        <http://www.w3.org/ns/dqv#Dimension> ;
               <http://www.w3.org/2004/02/skos/core#broader> :currency ;
@@ -281,7 +281,7 @@
                                                            <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#dataUpdateCurrency
+###  https://mmarkus1.github.io/dqvch#dataUpdateCurrency
 :dataUpdateCurrency rdf:type owl:NamedIndividual ,
                              <http://www.w3.org/ns/dqv#Dimension> ;
                     <http://www.w3.org/2004/02/skos/core#broader> :currency ;
@@ -294,7 +294,7 @@
                                                                  <https://doi.org/10.1145/240455.240479> .
 
 
-###  https://w3id.org/dqvch#externalAccuracy
+###  https://mmarkus1.github.io/dqvch#externalAccuracy
 :externalAccuracy rdf:type owl:NamedIndividual ,
                            <http://www.w3.org/ns/dqv#Dimension> ;
                   <http://www.w3.org/2004/02/skos/core#broader> :accuracy ;
@@ -307,7 +307,7 @@
                   <http://www.w3.org/ns/prov#wasInfluencedBy> <https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf> .
 
 
-###  https://w3id.org/dqvch#externalCompleteness
+###  https://mmarkus1.github.io/dqvch#externalCompleteness
 :externalCompleteness rdf:type owl:NamedIndividual ,
                                <http://www.w3.org/ns/dqv#Dimension> ;
                       <http://www.w3.org/2004/02/skos/core#broader> :completeness ;
@@ -320,7 +320,7 @@
                                                                   <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#integrity
+###  https://mmarkus1.github.io/dqvch#integrity
 :integrity rdf:type owl:NamedIndividual ,
                     <http://www.w3.org/ns/dqv#Dimension> ;
            <http://www.w3.org/2004/02/skos/core#broader> :accessibility ;
@@ -334,7 +334,7 @@
                                                       <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#internalCompleteness
+###  https://mmarkus1.github.io/dqvch#internalCompleteness
 :internalCompleteness rdf:type owl:NamedIndividual ,
                                <http://www.w3.org/ns/dqv#Dimension> ;
                       <http://www.w3.org/2004/02/skos/core#broader> :completeness ;
@@ -351,13 +351,13 @@
                                                                    <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#intrinsicDimensions
+###  https://mmarkus1.github.io/dqvch#intrinsicDimensions
 :intrinsicDimensions rdf:type owl:NamedIndividual ,
                               <http://www.w3.org/ns/dqv#Category> ;
                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Intrinsic Dimensions"@en .
 
 
-###  https://w3id.org/dqvch#logicalConsistency
+###  https://mmarkus1.github.io/dqvch#logicalConsistency
 :logicalConsistency rdf:type owl:NamedIndividual ,
                              <http://www.w3.org/ns/dqv#Dimension> ;
                     <http://www.w3.org/2004/02/skos/core#broader> :consistency ;
@@ -372,7 +372,7 @@
                                                                <https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf> .
 
 
-###  https://w3id.org/dqvch#plausibility
+###  https://mmarkus1.github.io/dqvch#plausibility
 :plausibility rdf:type owl:NamedIndividual ,
                        <http://www.w3.org/ns/dqv#Dimension> ;
               <http://www.w3.org/2004/02/skos/core#definition> "Plausibility refers to the degree to which information can be considered credible."@en ;
@@ -382,7 +382,7 @@
               <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#precision
+###  https://mmarkus1.github.io/dqvch#precision
 :precision rdf:type owl:NamedIndividual ,
                     <http://www.w3.org/ns/dqv#Dimension> ;
            <http://www.w3.org/2004/02/skos/core#broader> :accuracy ;
@@ -396,7 +396,7 @@
            <http://www.w3.org/ns/prov#wasInfluencedBy> <https://doi.org/10.1145/240455.240479> .
 
 
-###  https://w3id.org/dqvch#provenance
+###  https://mmarkus1.github.io/dqvch#provenance
 :provenance rdf:type owl:NamedIndividual ,
                      <http://www.w3.org/ns/dqv#Dimension> ;
             <http://www.w3.org/2004/02/skos/core#broader> :plausibility ;
@@ -408,7 +408,7 @@
             <http://www.w3.org/ns/prov#wasDerivedFrom> <https://doi.org/10.1145/3362121> .
 
 
-###  https://w3id.org/dqvch#relevance
+###  https://mmarkus1.github.io/dqvch#relevance
 :relevance rdf:type owl:NamedIndividual ,
                     <http://www.w3.org/ns/dqv#Dimension> ;
            <http://www.w3.org/2004/02/skos/core#broader> :conciseness ;
@@ -420,7 +420,7 @@
                                                         <https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf> .
 
 
-###  https://w3id.org/dqvch#semanticAccuracy
+###  https://mmarkus1.github.io/dqvch#semanticAccuracy
 :semanticAccuracy rdf:type owl:NamedIndividual ,
                            <http://www.w3.org/ns/dqv#Dimension> ;
                   <http://www.w3.org/2004/02/skos/core#broader> :accuracy ;
@@ -437,7 +437,7 @@
                   <http://www.w3.org/ns/prov#wasInfluencedBy> <https://doi.org/10.1145/1541880.1541883> .
 
 
-###  https://w3id.org/dqvch#syntacticAccuracy
+###  https://mmarkus1.github.io/dqvch#syntacticAccuracy
 :syntacticAccuracy rdf:type owl:NamedIndividual ,
                             <http://www.w3.org/ns/dqv#Dimension> ;
                    <http://www.w3.org/2004/02/skos/core#broader> :accuracy ;
@@ -452,7 +452,7 @@
                    <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.iso.org/standard/35736.html> .
 
 
-###  https://w3id.org/dqvch#temporalTraceability
+###  https://mmarkus1.github.io/dqvch#temporalTraceability
 :temporalTraceability rdf:type owl:NamedIndividual ,
                                <http://www.w3.org/ns/dqv#Dimension> ;
                       <http://www.w3.org/2004/02/skos/core#broader> :traceability ;
@@ -464,7 +464,7 @@
                       <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf> .
 
 
-###  https://w3id.org/dqvch#timeConcurrency
+###  https://mmarkus1.github.io/dqvch#timeConcurrency
 :timeConcurrency rdf:type owl:NamedIndividual ,
                           <http://www.w3.org/ns/dqv#Dimension> ;
                  <http://www.w3.org/2004/02/skos/core#broader> :currency ;
@@ -474,7 +474,7 @@
                  <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#traceability
+###  https://mmarkus1.github.io/dqvch#traceability
 :traceability rdf:type owl:NamedIndividual ,
                        <http://www.w3.org/ns/dqv#Dimension> ;
               <http://www.w3.org/2004/02/skos/core#definition> "Traceability refers to the availability of information regarding changes of data over time."@en ;
@@ -484,7 +484,7 @@
               <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#trustworthiness
+###  https://mmarkus1.github.io/dqvch#trustworthiness
 :trustworthiness rdf:type owl:NamedIndividual ,
                           <http://www.w3.org/ns/dqv#Dimension> ;
                  <http://www.w3.org/2004/02/skos/core#broader> :plausibility ;
@@ -498,7 +498,7 @@
                  <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf> .
 
 
-###  https://w3id.org/dqvch#understandability
+###  https://mmarkus1.github.io/dqvch#understandability
 :understandability rdf:type owl:NamedIndividual ,
                             <http://www.w3.org/ns/dqv#Dimension> ;
                    <http://www.w3.org/2004/02/skos/core#definition> "Understandability refers to the ease with which data can be comprehended and processed by users, including both humans and tools."@en ;
@@ -508,7 +508,7 @@
                    <http://www.w3.org/ns/dqv#inCategory> :contextualDimensions .
 
 
-###  https://w3id.org/dqvch#versatility
+###  https://mmarkus1.github.io/dqvch#versatility
 :versatility rdf:type owl:NamedIndividual ,
                       <http://www.w3.org/ns/dqv#Dimension> ;
              <http://www.w3.org/2004/02/skos/core#broader> :understandability ;
