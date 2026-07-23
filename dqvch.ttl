@@ -4,7 +4,7 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 @prefix prov:    <http://www.w3.org/ns/prov#> .
-@prefix dqvch:   <https://w3id.org/dqvch#> .
+@prefix dqvch:   <https://mmarkus1.github.io/dqvch#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix vann:    <http://purl.org/vocab/vann/> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
@@ -48,7 +48,7 @@ dqvch:
                       <https://orcid.org/0000-0002-3975-5238> ;
     owl:versionInfo   "1.0.0" ;
     vann:preferredNamespacePrefix "dqvch" ;
-    vann:preferredNamespaceUri    "https://w3id.org/dqvch#" ;
+    vann:preferredNamespaceUri    "https://mmarkus1.github.io/dqvch#" ;
     dcterms:bibliographicCitation "Matoni, M., Kesper, A., & Taentzer, G. (2026). Quality of Descriptive Information on Cultural Heritage Objects: Definition and Empirical Evaluation. arXiv:2602.21249. https://doi.org/10.48550/arXiv.2602.21249"@en ;
     rdfs:seeAlso      <https://mmarkus1.github.io/dqvch/> .
 
