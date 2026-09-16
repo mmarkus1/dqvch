@@ -1,33 +1,40 @@
 # DQVCH — Data Quality Vocabulary for Cultural Heritage
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20136037-blue.svg)](https://doi.org/10.5281/zenodo.20136037)
-[![arXiv](https://img.shields.io/badge/arXiv-2602.21249-b31b1b.svg)](https://doi.org/10.48550/arXiv.2602.21249)
 [![W3C DQV](https://img.shields.io/badge/based%20on-W3C%20DQV-005A9C.svg)](https://www.w3.org/TR/vocab-dqv/)
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue.svg)](https://mmarkus1.github.io/dqvch/)
 
 A vocabulary of data quality dimensions for descriptive information about cultural
 heritage objects, modelled using [W3C DQV](https://www.w3.org/TR/vocab-dqv/).
 
-→ **[Browse the vocabulary](https://mmarkus1.github.io/dqvch/)**
+## Anonymised review version
 
-## Vocabulary
+This is an anonymised copy prepared for double-blind peer review.
+Authorship, citation and archive metadata have been withheld, and the vocabulary
+namespace has been replaced by the reserved documentation domain `example.org`,
+so vocabulary URIs do not dereference in this version.
+The permanent namespace and the full metadata will be restored upon publication.
 
-The vocabulary is defined in [`dqvch.ttl`](dqvch.ttl) with a human-readable rendering
-at [mmarkus1.github.io/dqvch/](https://mmarkus1.github.io/dqvch/). It was first
-published and described in [Matoni et al. (2026)](https://doi.org/10.48550/arXiv.2602.21249).
+## Contents
 
-## Citation
+| Path | Description |
+| --- | --- |
+| [`dqvch.ttl`](dqvch.ttl) | The vocabulary in Turtle syntax |
+| [`docs/index.html`](docs/index.html) | Human-readable rendering, generated with [Widoco](https://github.com/dgarijo/Widoco), self-contained |
+| [`config.properties`](config.properties) | Widoco configuration used to generate the rendering |
+| [`fix_source_links.py`](fix_source_links.py) | Post-processing step that turns provenance references into outbound links |
 
-To cite the **vocabulary** (Turtle file):
+## Reading the vocabulary
 
-> Matoni, M., Kesper, A., & Taentzer, G. (2026). *DQVCH — Data Quality Vocabulary for
-> Cultural Heritage* (v1.0.0) [Dataset]. Zenodo.
-> https://doi.org/10.5281/zenodo.20136037
+Open [`docs/index.html`](docs/index.html) in a browser to browse the vocabulary without
+any additional tooling.
+The file is self-contained: all sections are embedded, so it renders correctly when
+opened directly from disk.
+It lists every dimension with its label, definition and examples, together with the
+prior works each dimension was derived from, expressed with W3C PROV-O predicates
+(`prov:hadPrimarySource`, `prov:wasDerivedFrom`, `prov:wasInfluencedBy`).
 
-To cite the **paper**:
+The Turtle file remains the authoritative, machine-readable form.
 
-> Matoni, M., Kesper, A., & Taentzer, G. (2026). Quality of Descriptive Information on
-> Cultural Heritage Objects: Definition and Empirical Evaluation.
-> *arXiv preprint arXiv:2602.21249*.
-> https://doi.org/10.48550/arXiv.2602.21249
+## License
+
+The vocabulary is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
