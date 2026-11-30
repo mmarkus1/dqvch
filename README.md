@@ -9,12 +9,12 @@
 A vocabulary of data quality dimensions for descriptive information about cultural
 heritage objects, modelled using [W3C DQV](https://www.w3.org/TR/vocab-dqv/).
 
-→ **[Browse the vocabulary](https://mmarkus1.github.io/dqvch/)**
+→ **[Browse the vocabulary](https://w3id.org/dqvch)**
 
 ## Vocabulary
 
 The vocabulary is defined in [`dqvch.ttl`](dqvch.ttl) with a human-readable rendering
-at [mmarkus1.github.io/dqvch/](https://mmarkus1.github.io/dqvch/). It was first
+at [w3id.org/dqvch](https://w3id.org/dqvch). It was first
 published and described in [Matoni et al. (2026)](https://doi.org/10.48550/arXiv.2602.21249).
 
 ## Citation
