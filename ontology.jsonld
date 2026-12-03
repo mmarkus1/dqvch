@@ -72,7 +72,7 @@
     "@value" : "Zaveri et al. (2016)"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#",
+  "@id" : "https://w3id.org/dqvch#",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
@@ -92,7 +92,7 @@
     "@value" : "dqvch"
   } ],
   "http://purl.org/vocab/vann/preferredNamespaceUri" : [ {
-    "@value" : "https://mmarkus1.github.io/dqvch#"
+    "@value" : "https://w3id.org/dqvch#"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -106,10 +106,10 @@
     "@id" : "https://mmarkus1.github.io/dqvch/"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.0.0"
+    "@value" : "1.0.1"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#accessibility",
+  "@id" : "https://w3id.org/dqvch#accessibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -119,21 +119,21 @@
     "@value" : "Accessibility refers to additional information that govern access to data."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#availability"
+    "@id" : "https://w3id.org/dqvch#availability"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#confidentiality"
+    "@id" : "https://w3id.org/dqvch#confidentiality"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#integrity"
+    "@id" : "https://w3id.org/dqvch#integrity"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Accessibility"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#accuracy",
+  "@id" : "https://w3id.org/dqvch#accuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -143,31 +143,31 @@
     "@value" : "Accuracy captures the degree to which a dataset correctly and precisely represents information, in accordance with defined standards."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#compliance"
+    "@id" : "https://w3id.org/dqvch#compliance"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#externalAccuracy"
+    "@id" : "https://w3id.org/dqvch#externalAccuracy"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#precision"
+    "@id" : "https://w3id.org/dqvch#precision"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#semanticAccuracy"
+    "@id" : "https://w3id.org/dqvch#semanticAccuracy"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#syntacticAccuracy"
+    "@id" : "https://w3id.org/dqvch#syntacticAccuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Accuracy"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#appropriateness",
+  "@id" : "https://w3id.org/dqvch#appropriateness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#understandability"
+    "@id" : "https://w3id.org/dqvch#understandability"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -182,7 +182,7 @@
     "@value" : "Appropriateness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -192,13 +192,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#availability",
+  "@id" : "https://w3id.org/dqvch#availability",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accessibility"
+    "@id" : "https://w3id.org/dqvch#accessibility"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -213,7 +213,7 @@
     "@value" : "Availability"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -226,13 +226,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#causalTraceability",
+  "@id" : "https://w3id.org/dqvch#causalTraceability",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#traceability"
+    "@id" : "https://w3id.org/dqvch#traceability"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -247,19 +247,19 @@
     "@value" : "Causal Traceability"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#wasDerivedFrom" : [ {
     "@id" : "https://doi.org/10.1145/3362121"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#coherence",
+  "@id" : "https://w3id.org/dqvch#coherence",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#consistency"
+    "@id" : "https://w3id.org/dqvch#consistency"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -286,7 +286,7 @@
     "@value" : "Coherence"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -303,13 +303,13 @@
     "@id" : "https://doi.org/10.1145/240455.240479"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#compactness",
+  "@id" : "https://w3id.org/dqvch#compactness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#conciseness"
+    "@id" : "https://w3id.org/dqvch#conciseness"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -330,7 +330,7 @@
     "@value" : "Compactness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.iso.org/standard/35736.html"
@@ -342,7 +342,7 @@
     "@id" : "https://doi.org/10.3233/SW-150175"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#completeness",
+  "@id" : "https://w3id.org/dqvch#completeness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -352,25 +352,25 @@
     "@value" : "Completeness refers to the extent to which all information required for a particular context of use is present."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#externalCompleteness"
+    "@id" : "https://w3id.org/dqvch#externalCompleteness"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#internalCompleteness"
+    "@id" : "https://w3id.org/dqvch#internalCompleteness"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Completeness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#compliance",
+  "@id" : "https://w3id.org/dqvch#compliance",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accuracy"
+    "@id" : "https://w3id.org/dqvch#accuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -388,7 +388,7 @@
     "@value" : "Compliance"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
@@ -401,7 +401,7 @@
     "@id" : "https://doi.org/10.3233/SW-150175"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#conciseness",
+  "@id" : "https://w3id.org/dqvch#conciseness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -411,25 +411,25 @@
     "@value" : "Conciseness reflects the degree to which a dataset presents essential information efficiently."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#compactness"
+    "@id" : "https://w3id.org/dqvch#compactness"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#relevance"
+    "@id" : "https://w3id.org/dqvch#relevance"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Conciseness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#confidentiality",
+  "@id" : "https://w3id.org/dqvch#confidentiality",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accessibility"
+    "@id" : "https://w3id.org/dqvch#accessibility"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -447,7 +447,7 @@
     "@value" : "Confidentiality"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
@@ -458,7 +458,7 @@
     "@id" : "https://doi.org/10.3233/SW-150175"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#consistency",
+  "@id" : "https://w3id.org/dqvch#consistency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -468,19 +468,19 @@
     "@value" : "Consistency refers to the uniformity of information within a dataset without internal conflicts."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#coherence"
+    "@id" : "https://w3id.org/dqvch#coherence"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#logicalConsistency"
+    "@id" : "https://w3id.org/dqvch#logicalConsistency"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Consistency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions",
+  "@id" : "https://w3id.org/dqvch#contextualDimensions",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Category"
@@ -490,7 +490,7 @@
     "@value" : "Contextual Dimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#currency",
+  "@id" : "https://w3id.org/dqvch#currency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -500,27 +500,27 @@
     "@value" : "Currency refers to the extent to which a dataset reflects up-to-date information from the domain of interest."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#dataCurrency"
+    "@id" : "https://w3id.org/dqvch#dataCurrency"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#dataUpdateCurrency"
+    "@id" : "https://w3id.org/dqvch#dataUpdateCurrency"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#timeConcurrency"
+    "@id" : "https://w3id.org/dqvch#timeConcurrency"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Currency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#dataCurrency",
+  "@id" : "https://w3id.org/dqvch#dataCurrency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#currency"
+    "@id" : "https://w3id.org/dqvch#currency"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -535,7 +535,7 @@
     "@value" : "Data Currency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -545,13 +545,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#dataUpdateCurrency",
+  "@id" : "https://w3id.org/dqvch#dataUpdateCurrency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#currency"
+    "@id" : "https://w3id.org/dqvch#currency"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -569,7 +569,7 @@
     "@value" : "Data Update Currency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/1012453.1012461"
@@ -577,13 +577,13 @@
     "@id" : "https://doi.org/10.1145/240455.240479"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#externalAccuracy",
+  "@id" : "https://w3id.org/dqvch#externalAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accuracy"
+    "@id" : "https://w3id.org/dqvch#accuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -601,7 +601,7 @@
     "@value" : "External Accuracy"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#wasDerivedFrom" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -610,13 +610,13 @@
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#externalCompleteness",
+  "@id" : "https://w3id.org/dqvch#externalCompleteness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#completeness"
+    "@id" : "https://w3id.org/dqvch#completeness"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -631,7 +631,7 @@
     "@value" : "External Completeness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -642,13 +642,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#integrity",
+  "@id" : "https://w3id.org/dqvch#integrity",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accessibility"
+    "@id" : "https://w3id.org/dqvch#accessibility"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -663,7 +663,7 @@
     "@value" : "Integrity"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
@@ -676,13 +676,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#internalCompleteness",
+  "@id" : "https://w3id.org/dqvch#internalCompleteness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#completeness"
+    "@id" : "https://w3id.org/dqvch#completeness"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -700,7 +700,7 @@
     "@value" : "Internal Completeness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/1012453.1012461"
@@ -716,7 +716,7 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions",
+  "@id" : "https://w3id.org/dqvch#intrinsicDimensions",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Category"
@@ -726,13 +726,13 @@
     "@value" : "Intrinsic Dimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#logicalConsistency",
+  "@id" : "https://w3id.org/dqvch#logicalConsistency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#consistency"
+    "@id" : "https://w3id.org/dqvch#consistency"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -747,7 +747,7 @@
     "@value" : "Logical Consistency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/1541880.1541883"
@@ -762,7 +762,7 @@
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#plausibility",
+  "@id" : "https://w3id.org/dqvch#plausibility",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -772,25 +772,25 @@
     "@value" : "Plausibility refers to the degree to which information can be considered credible."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#provenance"
+    "@id" : "https://w3id.org/dqvch#provenance"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#trustworthiness"
+    "@id" : "https://w3id.org/dqvch#trustworthiness"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Plausibility"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#precision",
+  "@id" : "https://w3id.org/dqvch#precision",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accuracy"
+    "@id" : "https://w3id.org/dqvch#accuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -805,7 +805,7 @@
     "@value" : "Precision"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
@@ -819,13 +819,13 @@
     "@id" : "https://doi.org/10.1145/240455.240479"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#provenance",
+  "@id" : "https://w3id.org/dqvch#provenance",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#plausibility"
+    "@id" : "https://w3id.org/dqvch#plausibility"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -840,7 +840,7 @@
     "@value" : "Provenance"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
@@ -849,13 +849,13 @@
     "@id" : "https://doi.org/10.1145/3362121"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#relevance",
+  "@id" : "https://w3id.org/dqvch#relevance",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#conciseness"
+    "@id" : "https://w3id.org/dqvch#conciseness"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -870,7 +870,7 @@
     "@value" : "Relevance"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -878,13 +878,13 @@
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#semanticAccuracy",
+  "@id" : "https://w3id.org/dqvch#semanticAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accuracy"
+    "@id" : "https://w3id.org/dqvch#accuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -902,7 +902,7 @@
     "@value" : "Semantic Accuracy"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/240455.240479"
@@ -920,13 +920,13 @@
     "@id" : "https://doi.org/10.1145/1541880.1541883"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#syntacticAccuracy",
+  "@id" : "https://w3id.org/dqvch#syntacticAccuracy",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#accuracy"
+    "@id" : "https://w3id.org/dqvch#accuracy"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -941,7 +941,7 @@
     "@value" : "Syntactic Accuracy"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#intrinsicDimensions"
+    "@id" : "https://w3id.org/dqvch#intrinsicDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/1012453.1012461"
@@ -956,13 +956,13 @@
     "@id" : "https://www.iso.org/standard/35736.html"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#temporalTraceability",
+  "@id" : "https://w3id.org/dqvch#temporalTraceability",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#traceability"
+    "@id" : "https://w3id.org/dqvch#traceability"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -977,7 +977,7 @@
     "@value" : "Temporal Traceability"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://www.iso.org/standard/35736.html"
@@ -986,13 +986,13 @@
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#timeConcurrency",
+  "@id" : "https://w3id.org/dqvch#timeConcurrency",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#currency"
+    "@id" : "https://w3id.org/dqvch#currency"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -1007,10 +1007,10 @@
     "@value" : "Time Concurrency"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#traceability",
+  "@id" : "https://w3id.org/dqvch#traceability",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -1020,25 +1020,25 @@
     "@value" : "Traceability refers to the availability of information regarding changes of data over time."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#causalTraceability"
+    "@id" : "https://w3id.org/dqvch#causalTraceability"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#temporalTraceability"
+    "@id" : "https://w3id.org/dqvch#temporalTraceability"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Traceability"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#trustworthiness",
+  "@id" : "https://w3id.org/dqvch#trustworthiness",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#plausibility"
+    "@id" : "https://w3id.org/dqvch#plausibility"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -1056,7 +1056,7 @@
     "@value" : "Trustworthiness"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.3233/SW-150175"
@@ -1067,7 +1067,7 @@
     "@id" : "https://www.dama-nl.org/wp-content/uploads/2020/11/3DQ-Dictionary-of-Dimensions-of-Data-Quality-version-1.2-d.d.-14-Nov-2020.pdf"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#understandability",
+  "@id" : "https://w3id.org/dqvch#understandability",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
@@ -1077,25 +1077,25 @@
     "@value" : "Understandability refers to the ease with which data can be comprehended and processed by users, including both humans and tools."
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#appropriateness"
+    "@id" : "https://w3id.org/dqvch#appropriateness"
   }, {
-    "@id" : "https://mmarkus1.github.io/dqvch#versatility"
+    "@id" : "https://w3id.org/dqvch#versatility"
   } ],
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Understandability"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ]
 }, {
-  "@id" : "https://mmarkus1.github.io/dqvch#versatility",
+  "@id" : "https://w3id.org/dqvch#versatility",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/ns/dqv#Dimension"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#understandability"
+    "@id" : "https://w3id.org/dqvch#understandability"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -1116,7 +1116,7 @@
     "@value" : "Versatility"
   } ],
   "http://www.w3.org/ns/dqv#inCategory" : [ {
-    "@id" : "https://mmarkus1.github.io/dqvch#contextualDimensions"
+    "@id" : "https://w3id.org/dqvch#contextualDimensions"
   } ],
   "http://www.w3.org/ns/prov#hadPrimarySource" : [ {
     "@id" : "https://doi.org/10.1145/3362121"
