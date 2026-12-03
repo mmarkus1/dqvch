@@ -4,7 +4,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20136036-blue.svg)](https://doi.org/10.5281/zenodo.20136036)
 [![arXiv](https://img.shields.io/badge/arXiv-2602.21249-b31b1b.svg)](https://doi.org/10.48550/arXiv.2602.21249)
 [![W3C DQV](https://img.shields.io/badge/based%20on-W3C%20DQV-005A9C.svg)](https://www.w3.org/TR/vocab-dqv/)
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue.svg)](https://mmarkus1.github.io/dqvch/)
+[![Documentation](https://img.shields.io/badge/docs-w3id.org%2Fdqvch-blue.svg)](https://w3id.org/dqvch)
 
 A vocabulary of data quality dimensions for descriptive information about cultural
 heritage objects, modelled using [W3C DQV](https://www.w3.org/TR/vocab-dqv/).
@@ -13,17 +13,25 @@ heritage objects, modelled using [W3C DQV](https://www.w3.org/TR/vocab-dqv/).
 
 ## Vocabulary
 
-The vocabulary is defined in [`dqvch.ttl`](dqvch.ttl) with a human-readable rendering
-at [w3id.org/dqvch](https://w3id.org/dqvch). It was first
-published and described in [Matoni et al. (2026)](https://doi.org/10.48550/arXiv.2602.21249).
+The vocabulary is defined in [`dqvch.ttl`](dqvch.ttl) with a human-readable rendering at [w3id.org/dqvch](https://w3id.org/dqvch).
+It was first published and described in [Matoni et al. (2026)](https://doi.org/10.48550/arXiv.2602.21249).
+
+Namespace and preferred prefix:
+
+```turtle
+@prefix dqvch: <https://w3id.org/dqvch#> .
+```
 
 ## Citation
 
 To cite the **vocabulary** (Turtle file):
 
 > Matoni, M., Kesper, A., & Taentzer, G. (2026). *DQVCH — Data Quality Vocabulary for
-> Cultural Heritage* (v1.0.1) [Dataset]. Zenodo.
-> https://doi.org/10.5281/zenodo.24773035
+> Cultural Heritage* [Dataset]. Zenodo.
+> https://doi.org/10.5281/zenodo.20136036
+
+This DOI always resolves to the latest version.
+To cite a specific version, use the "Cite this repository" button on GitHub.
 
 To cite the **paper**:
 
