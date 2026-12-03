@@ -13,7 +13,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-3975-5238"
 license: CC-BY-4.0
 repository-code: "https://github.com/mmarkus1/dqvch"
-url: "https://mmarkus1.github.io/dqvch/"
+url: "https://w3id.org/dqvch"
 version: "1.0.0"
 date-released: "2026-05-11"
 doi: "10.5281/zenodo.20136037"
