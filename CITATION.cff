@@ -14,12 +14,12 @@ authors:
 license: CC-BY-4.0
 repository-code: "https://github.com/mmarkus1/dqvch"
 url: "https://w3id.org/dqvch"
-version: "1.0.0"
-date-released: "2026-05-11"
-doi: "10.5281/zenodo.20136037"
+version: "1.0.1"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24773035"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.20136037"
+    value: "10.5281/zenodo.24773035"
     description: "Zenodo archive of the vocabulary"
 references:
   - type: article

@@ -1,7 +1,7 @@
 # DQVCH — Data Quality Vocabulary for Cultural Heritage
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20136037-blue.svg)](https://doi.org/10.5281/zenodo.20136037)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20136036-blue.svg)](https://doi.org/10.5281/zenodo.20136036)
 [![arXiv](https://img.shields.io/badge/arXiv-2602.21249-b31b1b.svg)](https://doi.org/10.48550/arXiv.2602.21249)
 [![W3C DQV](https://img.shields.io/badge/based%20on-W3C%20DQV-005A9C.svg)](https://www.w3.org/TR/vocab-dqv/)
 [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue.svg)](https://mmarkus1.github.io/dqvch/)
@@ -22,8 +22,8 @@ published and described in [Matoni et al. (2026)](https://doi.org/10.48550/arXiv
 To cite the **vocabulary** (Turtle file):
 
 > Matoni, M., Kesper, A., & Taentzer, G. (2026). *DQVCH — Data Quality Vocabulary for
-> Cultural Heritage* (v1.0.0) [Dataset]. Zenodo.
-> https://doi.org/10.5281/zenodo.20136037
+> Cultural Heritage* (v1.0.1) [Dataset]. Zenodo.
+> https://doi.org/10.5281/zenodo.24773035
 
 To cite the **paper**:
 
